@@ -43,7 +43,7 @@
       "sharesgrowthyoy": "1.811%",
       "sharesgrowthqoq": "0.493%",
       "sharesInsiders": "4.365%",
-      "sharesInstitutions": "61.857%",
+      "sharesInstitutions": "61.855%",
       "float": "80,329,953"
     },
     "ratios": {
@@ -77,7 +77,7 @@
       "roa": "1.648%",
       "roic": "6.344%",
       "roce": "8.005%",
-      "wacc": "8.307%",
+      "wacc": "8.287%",
       "revPerEmployee": "438,046",
       "profitPerEmployee": "13,469",
       "employees": "1,407",
@@ -89,19 +89,19 @@
       "taxrate": "26.731%"
     },
     "stockPrice": {
-      "beta": "1.474",
-      "ch1y": "-40.00%",
-      "sma50": "2.487",
-      "sma200": "2.852",
-      "rsi": "51.243",
-      "averageVolume": "1,456,699"
+      "beta": "1.464",
+      "ch1y": "-42.60%",
+      "sma50": "2.485",
+      "sma200": "2.810",
+      "rsi": "51.274",
+      "averageVolume": "1,240,445"
     },
     "shortSelling": {
-      "shortInterest": "3,525,602",
-      "shortPriorMonth": "3,578,331",
-      "shortShares": "2.925%",
-      "shortFloat": "4.389%",
-      "shortRatio": "3.690"
+      "shortInterest": "3,178,704",
+      "shortPriorMonth": "3,663,067",
+      "shortShares": "2.637%",
+      "shortFloat": "3.957%",
+      "shortRatio": "2.570"
     },
     "incomeStatement": {
       "revenue": "616,331,000",
@@ -638,7 +638,7 @@
             null,
             null,
             40942000,
-            null,
+            8798000,
             11400000,
             -37400000,
             "[PRO]",
@@ -738,19 +738,6 @@
       }
     },
     "recommendations": [
-      {
-        "buy": 1,
-        "date": "2025-12-23",
-        "hold": 2,
-        "sell": 0,
-        "month": "Dec '25",
-        "score": 6.875,
-        "total": 8,
-        "updated": "2025-12-23",
-        "consensus": "Buy",
-        "strongBuy": 5,
-        "strongSell": 0
-      },
       {
         "buy": 1,
         "date": "2026-01-22",
@@ -893,6 +880,19 @@
         "consensus": "Strong Buy",
         "strongBuy": 6,
         "strongSell": 0
+      },
+      {
+        "buy": 1,
+        "date": "2026-12-01",
+        "hold": 1,
+        "sell": 0,
+        "month": "Dec '26",
+        "score": 8.125,
+        "total": 8,
+        "updated": "2026-12-01",
+        "consensus": "Strong Buy",
+        "strongBuy": 6,
+        "strongSell": 0
       }
     ],
     "targets": {
@@ -901,7 +901,7 @@
       "count": 6,
       "median": 4,
       "average": 4.13,
-      "updated": "2026-11-10",
+      "updated": "2026-12-02",
       "filtered": {
         "1": {
           "low": 3.5,
@@ -909,15 +909,15 @@
           "count": 5,
           "median": 4,
           "average": 4.15,
-          "updated": "2026-11-10"
+          "updated": "2026-12-02"
         },
         "2": {
           "low": 3.5,
           "high": 5,
-          "count": 4,
+          "count": 5,
           "median": 4,
-          "average": 4.06,
-          "updated": "2026-11-06"
+          "average": 4.15,
+          "updated": "2026-12-02"
         },
         "3": {
           "low": 3.5,
@@ -925,7 +925,7 @@
           "count": 4,
           "median": 4,
           "average": 4.06,
-          "updated": "2026-11-06"
+          "updated": "2026-12-02"
         },
         "4": {
           "low": 3.5,
@@ -942,10 +942,6 @@
       },
       "currency": "USD",
       "chart": [
-        {
-          "c": 4.26,
-          "t": "2025-11-01"
-        },
         {
           "c": 4.13,
           "t": "2025-12-01"
@@ -991,16 +987,45 @@
           "t": "2026-10-01"
         },
         {
-          "c": 2.52,
+          "c": 2.54,
           "t": "2026-11-01"
         },
         {
+          "c": 2.52,
+          "t": "2026-12-01"
+        },
+        {
           "c": null,
-          "t": "2027-11-27"
+          "t": "2027-12-04"
         }
       ]
     },
     "ratings": [
+      {
+        "action_rt": "Maintains",
+        "pt_now": 5,
+        "pt_old": null,
+        "firm": "Canaccord Genuity",
+        "analyst": "Brian McNamara",
+        "slug": "brian-mcnamara",
+        "date": "2026-12-02",
+        "rating_new": "Buy",
+        "rating_old": "",
+        "time": "00:00:00",
+        "scores": {
+          "score": 49.5,
+          "stars": 3.3,
+          "total": 416,
+          "avg_return": 1.9,
+          "return_pct": null,
+          "analyst_rank": 4397,
+          "success_rate": 49.5,
+          "stock_avg_return": -10.4,
+          "stock_success_rate": 31.4,
+          "number_of_ranked_experts": 12632
+        },
+        "curr": "USD"
+      },
       {
         "action_rt": "Upgrades",
         "pt_now": 4.5,
@@ -1014,15 +1039,15 @@
         "time": "21:00:41",
         "scores": {
           "score": 50,
-          "stars": 1.8,
+          "stars": 2,
           "total": 10,
-          "avg_return": 0.5,
+          "avg_return": 2.1,
           "return_pct": null,
-          "analyst_rank": 8135,
+          "analyst_rank": 7522,
           "success_rate": 50,
-          "stock_avg_return": -8,
+          "stock_avg_return": -2.6,
           "stock_success_rate": 0,
-          "number_of_ranked_experts": 12619
+          "number_of_ranked_experts": 12632
         },
         "curr": "USD"
       },
@@ -1038,16 +1063,16 @@
         "rating_old": "",
         "time": "15:06:42",
         "scores": {
-          "score": 51.4,
+          "score": 51.6,
           "stars": 4.6,
           "total": 436,
           "avg_return": 8.6,
           "return_pct": null,
-          "analyst_rank": 1055,
-          "success_rate": 51.4,
-          "stock_avg_return": -4,
-          "stock_success_rate": 47.1,
-          "number_of_ranked_experts": 12619
+          "analyst_rank": 1098,
+          "success_rate": 51.6,
+          "stock_avg_return": -3.3,
+          "stock_success_rate": 52.9,
+          "number_of_ranked_experts": 12632
         },
         "curr": "USD"
       },
@@ -1063,41 +1088,16 @@
         "rating_old": "",
         "time": "14:46:51",
         "scores": {
-          "score": 55.9,
-          "stars": 4.6,
-          "total": 494,
-          "avg_return": 6.8,
+          "score": 56.2,
+          "stars": 4.5,
+          "total": 495,
+          "avg_return": 6.6,
           "return_pct": null,
-          "analyst_rank": 1098,
-          "success_rate": 55.9,
-          "stock_avg_return": -11.9,
-          "stock_success_rate": 34.5,
-          "number_of_ranked_experts": 12619
-        },
-        "curr": "USD"
-      },
-      {
-        "action_rt": "Maintains",
-        "pt_now": 5,
-        "pt_old": 7,
-        "firm": "Canaccord Genuity",
-        "analyst": "Brian McNamara",
-        "slug": "brian-mcnamara",
-        "date": "2026-11-06",
-        "rating_new": "Buy",
-        "rating_old": "",
-        "time": "12:45:26",
-        "scores": {
-          "score": 49.4,
-          "stars": 3.4,
-          "total": 415,
-          "avg_return": 2.1,
-          "return_pct": null,
-          "analyst_rank": 4074,
-          "success_rate": 49.4,
-          "stock_avg_return": -12,
-          "stock_success_rate": 31.4,
-          "number_of_ranked_experts": 12619
+          "analyst_rank": 1201,
+          "success_rate": 56.2,
+          "stock_avg_return": -10.7,
+          "stock_success_rate": 37.9,
+          "number_of_ranked_experts": 12632
         },
         "curr": "USD"
       },
@@ -1113,16 +1113,16 @@
         "rating_old": "",
         "time": "17:30:09",
         "scores": {
-          "score": 56.7,
-          "stars": 4.6,
+          "score": 56.1,
+          "stars": 4.5,
           "total": 487,
-          "avg_return": 7.1,
+          "avg_return": 6.8,
           "return_pct": null,
-          "analyst_rank": 984,
-          "success_rate": 56.7,
+          "analyst_rank": 1183,
+          "success_rate": 56.1,
           "stock_avg_return": -33.3,
           "stock_success_rate": 33.3,
-          "number_of_ranked_experts": 12619
+          "number_of_ranked_experts": 12632
         },
         "curr": "USD"
       }

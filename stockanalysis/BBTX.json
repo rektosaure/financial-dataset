@@ -30,11 +30,11 @@
   "dividends": null,
   "statistics": {
     "valuation": {
-      "marketcap": "842,587,792",
-      "enterpriseValue": "771,112,792"
+      "marketcap": "1,003,056,447",
+      "enterpriseValue": "931,581,447"
     },
     "dates": {
-      "earningsdate": "Dec 8, 2026",
+      "earningsdate": "Dec 15, 2026",
       "exdivdate": "n/a"
     },
     "shares": {
@@ -43,7 +43,7 @@
       "sharesgrowthyoy": "n/a",
       "sharesgrowthqoq": "n/a",
       "sharesInsiders": "22.323%",
-      "sharesInstitutions": "9.250%",
+      "sharesInstitutions": "9.332%",
       "float": "19,636,490"
     },
     "ratios": {
@@ -93,8 +93,8 @@
       "ch1y": "n/a",
       "sma50": "n/a",
       "sma200": "n/a",
-      "rsi": "58.211",
-      "averageVolume": "337,896"
+      "rsi": "74.352",
+      "averageVolume": "209,885"
     },
     "shortSelling": {
       "shortInterest": "594,098",
@@ -127,8 +127,8 @@
       "capex": "n/a",
       "depreciationAmortization": "n/a",
       "netBorrowing": "n/a",
-      "fcf": "n/a",
-      "fcfps": "n/a"
+      "fcf": "-40,901,000",
+      "fcfps": "-0.803"
     },
     "margins": {
       "grossMargin": "n/a",
@@ -148,12 +148,12 @@
       "fcfPayoutRatio": "n/a",
       "buybackYield": "n/a",
       "totalReturn": "n/a",
-      "earningsYield": "-36.759%",
-      "fcfYield": "n/a"
+      "earningsYield": "-30.878%",
+      "fcfYield": "-4.078%"
     },
     "analystForecasts": {
       "priceTarget": "$43.00",
-      "priceTargetChange": "159.98%",
+      "priceTargetChange": "118.39%",
       "analystRatings": "Strong Buy",
       "analystCount": "4",
       "revenue3y": "n/a",
@@ -573,8 +573,12 @@
           "updated": "2026-11-24"
         },
         "4": {
-          "count": 0,
-          "updated": ""
+          "low": 36,
+          "high": 50,
+          "count": 2,
+          "median": 50,
+          "average": 43,
+          "updated": "2026-11-24"
         },
         "5": {
           "count": 0,
@@ -588,16 +592,44 @@
           "t": "2026-10-01"
         },
         {
-          "c": 16.54,
+          "c": 16.31,
           "t": "2026-11-01"
         },
         {
+          "c": 19.69,
+          "t": "2026-12-01"
+        },
+        {
           "c": null,
-          "t": "2027-11-27"
+          "t": "2027-12-04"
         }
       ]
     },
     "ratings": [
+      {
+        "action_rt": "Initiates",
+        "pt_now": null,
+        "pt_old": null,
+        "firm": "Evercore ISI",
+        "analyst": "Umer Raffat",
+        "slug": "umer-raffat",
+        "date": "2026-11-24",
+        "rating_new": "Buy",
+        "rating_old": "",
+        "time": "14:00:37",
+        "scores": {
+          "score": 52,
+          "stars": 4.3,
+          "total": 150,
+          "avg_return": 10.8,
+          "return_pct": null,
+          "analyst_rank": 1679,
+          "success_rate": 52,
+          "stock_avg_return": -0.9,
+          "stock_success_rate": 0,
+          "number_of_ranked_experts": 12630
+        }
+      },
       {
         "action_rt": "Initiates",
         "pt_now": null,
@@ -610,16 +642,16 @@
         "rating_old": "",
         "time": "11:21:05",
         "scores": {
-          "score": 42.2,
+          "score": 43.5,
           "stars": 4.9,
-          "total": 45,
-          "avg_return": 72.6,
+          "total": 46,
+          "avg_return": 73.2,
           "return_pct": null,
-          "analyst_rank": 305,
-          "success_rate": 42.2,
-          "stock_avg_return": 0,
+          "analyst_rank": 321,
+          "success_rate": 43.5,
+          "stock_avg_return": -0.9,
           "stock_success_rate": 0,
-          "number_of_ranked_experts": 12606
+          "number_of_ranked_experts": 12630
         }
       },
       {
@@ -634,16 +666,16 @@
         "rating_old": "",
         "time": "11:05:39",
         "scores": {
-          "score": 54.2,
-          "stars": 3.8,
-          "total": 472,
-          "avg_return": 2.8,
+          "score": 57,
+          "stars": 4.3,
+          "total": 467,
+          "avg_return": 4.8,
           "return_pct": null,
-          "analyst_rank": 2997,
-          "success_rate": 54.2,
-          "stock_avg_return": 0,
+          "analyst_rank": 1772,
+          "success_rate": 57,
+          "stock_avg_return": -0.9,
           "stock_success_rate": 0,
-          "number_of_ranked_experts": 12606
+          "number_of_ranked_experts": 12630
         },
         "curr": "USD"
       },
@@ -659,42 +691,18 @@
         "rating_old": "",
         "time": "10:20:47",
         "scores": {
-          "score": 45.9,
-          "stars": 3.5,
+          "score": 47.2,
+          "stars": 4,
           "total": 477,
-          "avg_return": 2.5,
+          "avg_return": 4.3,
           "return_pct": null,
-          "analyst_rank": 3725,
-          "success_rate": 45.9,
-          "stock_avg_return": 0,
+          "analyst_rank": 2621,
+          "success_rate": 47.2,
+          "stock_avg_return": -0.9,
           "stock_success_rate": 0,
-          "number_of_ranked_experts": 12606
+          "number_of_ranked_experts": 12630
         },
         "curr": "USD"
-      },
-      {
-        "action_rt": "Initiates",
-        "pt_now": null,
-        "pt_old": null,
-        "firm": "Evercore ISI",
-        "analyst": "Umer Raffat",
-        "slug": "umer-raffat",
-        "date": "2026-11-24",
-        "rating_new": "Buy",
-        "rating_old": "",
-        "time": "00:00:00",
-        "scores": {
-          "score": 51.7,
-          "stars": 4.3,
-          "total": 149,
-          "avg_return": 10.1,
-          "return_pct": null,
-          "analyst_rank": 1735,
-          "success_rate": 51.7,
-          "stock_avg_return": 0,
-          "stock_success_rate": 0,
-          "number_of_ranked_experts": 12606
-        }
       }
     ],
     "priceTargets": {
@@ -812,12 +820,12 @@
           -16655999.999999998
         ],
         "marketcap": [
-          842587792,
+          1003056447,
           null,
           null
         ],
         "ev": [
-          771112792,
+          931581447,
           null,
           null
         ]
@@ -1205,12 +1213,12 @@
           448000
         ],
         "marketcap": [
-          842587792,
+          1003056447,
           null,
           null
         ],
         "ev": [
-          771112792,
+          931581447,
           null,
           null
         ]
@@ -1534,12 +1542,12 @@
           448000
         ],
         "marketcap": [
-          842587792,
+          1003056447,
           null,
           null
         ],
         "ev": [
-          771112792,
+          931581447,
           null,
           null
         ]
@@ -1643,12 +1651,12 @@
           10706400
         ],
         "marketcap": [
-          842587792,
+          1003056447,
           null,
           null
         ],
         "ev": [
-          771112792,
+          931581447,
           null,
           null
         ]
@@ -1847,12 +1855,12 @@
           10706400
         ],
         "marketcap": [
-          842587792,
+          1003056447,
           null,
           null
         ],
         "ev": [
-          771112792,
+          931581447,
           null,
           null
         ]
@@ -1906,12 +1914,12 @@
           -37.179
         ],
         "marketcap": [
-          842587792,
+          1003056447,
           null,
           null
         ],
         "ev": [
-          771112792,
+          931581447,
           null,
           null
         ]
@@ -1954,13 +1962,13 @@
           null
         ],
         "marketcap": [
-          842587792,
+          1003056447,
           null,
           null,
           null
         ],
         "ev": [
-          771112792,
+          931581447,
           null,
           null,
           null
@@ -2013,12 +2021,12 @@
           -37.179
         ],
         "marketcap": [
-          842587792,
+          1003056447,
           null,
           null
         ],
         "ev": [
-          771112792,
+          931581447,
           null,
           null
         ]

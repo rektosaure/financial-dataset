@@ -30,8 +30,8 @@
   "dividends": null,
   "statistics": {
     "valuation": {
-      "marketcap": "397,557,912",
-      "enterpriseValue": "5,526,456,912"
+      "marketcap": "463,269,964",
+      "enterpriseValue": "5,592,168,964"
     },
     "dates": {
       "earningsdate": "Sep 3, 2026",
@@ -43,13 +43,13 @@
       "sharesgrowthyoy": "75.469%",
       "sharesgrowthqoq": "15.816%",
       "sharesInsiders": "20.125%",
-      "sharesInstitutions": "36.138%",
+      "sharesInstitutions": "36.141%",
       "float": "65,314,116"
     },
     "ratios": {
       "pe": "n/a",
       "peForward": "n/a",
-      "ps": "0.133",
+      "ps": "0.151",
       "psForward": "n/a",
       "pb": "n/a",
       "ptbvRatio": "n/a",
@@ -59,7 +59,7 @@
     },
     "evRatios": {
       "evEarnings": "n/a",
-      "evSales": "1.84",
+      "evSales": "1.86",
       "evEbitda": "n/a",
       "evEbit": "n/a",
       "evFcf": "n/a"
@@ -77,7 +77,7 @@
       "roa": "-56.056%",
       "roic": "-50.808%",
       "roce": "31.610%",
-      "wacc": "3.249%",
+      "wacc": "3.416%",
       "revPerEmployee": "1,776,747",
       "profitPerEmployee": "-1,190,154",
       "employees": "1,686",
@@ -89,12 +89,12 @@
       "taxrate": "n/a"
     },
     "stockPrice": {
-      "beta": "1.896",
-      "ch1y": "-85.85%",
-      "sma50": "4.620",
-      "sma200": "14.009",
-      "rsi": "29.386",
-      "averageVolume": "331,336"
+      "beta": "2.074",
+      "ch1y": "-83.34%",
+      "sma50": "4.104",
+      "sma200": "13.630",
+      "rsi": "44.703",
+      "averageVolume": "623,322"
     },
     "shortSelling": {
       "shortInterest": "2,389,953",
@@ -148,12 +148,12 @@
       "fcfPayoutRatio": "n/a",
       "buybackYield": "-75.469%",
       "totalReturn": "-75.469%",
-      "earningsYield": "-671.019%",
-      "fcfYield": "-353.227%"
+      "earningsYield": "-575.839%",
+      "fcfYield": "-309.714%"
     },
     "analystForecasts": {
       "priceTarget": "$5.00",
-      "priceTargetChange": "106.61%",
+      "priceTargetChange": "77.31%",
       "analystRatings": "Sell",
       "analystCount": "3",
       "revenue3y": "23.74%",
@@ -635,19 +635,6 @@
     "recommendations": [
       {
         "buy": 0,
-        "date": "2025-09-29",
-        "hold": 2,
-        "sell": 1,
-        "month": "Sep '25",
-        "score": -1.6666666666666667,
-        "total": 3,
-        "updated": "2025-09-29",
-        "consensus": "Hold",
-        "strongBuy": 0,
-        "strongSell": 0
-      },
-      {
-        "buy": 0,
         "date": "2025-10-09",
         "hold": 2,
         "sell": 1,
@@ -788,6 +775,19 @@
         "consensus": "Sell",
         "strongBuy": 0,
         "strongSell": 1
+      },
+      {
+        "buy": 0,
+        "date": "2026-11-26",
+        "hold": 1,
+        "sell": 1,
+        "month": "Nov '26",
+        "score": -5,
+        "total": 3,
+        "updated": "2026-11-26",
+        "consensus": "Sell",
+        "strongBuy": 0,
+        "strongSell": 1
       }
     ],
     "targets": {
@@ -834,10 +834,6 @@
       "currency": "USD",
       "chart": [
         {
-          "c": 16.692,
-          "t": "2025-11-01"
-        },
-        {
           "c": 21.37,
           "t": "2025-12-01"
         },
@@ -882,16 +878,44 @@
           "t": "2026-10-01"
         },
         {
-          "c": 2.43,
+          "c": 2.05,
           "t": "2026-11-01"
         },
         {
+          "c": 2.83,
+          "t": "2026-12-01"
+        },
+        {
           "c": null,
-          "t": "2027-11-27"
+          "t": "2027-12-04"
         }
       ]
     },
     "ratings": [
+      {
+        "action_rt": "Maintains",
+        "pt_now": null,
+        "pt_old": null,
+        "firm": "Cantor Fitzgerald",
+        "analyst": "Andres Sheppard",
+        "slug": "andres-sheppard",
+        "date": "2026-12-01",
+        "rating_new": "Sell",
+        "rating_old": "",
+        "time": "09:05:29",
+        "scores": {
+          "score": 33.6,
+          "stars": 1.2,
+          "total": 229,
+          "avg_return": -0.6,
+          "return_pct": null,
+          "analyst_rank": 9539,
+          "success_rate": 33.6,
+          "stock_avg_return": -8.3,
+          "stock_success_rate": 44.4,
+          "number_of_ranked_experts": 12630
+        }
+      },
       {
         "action_rt": "Maintains",
         "pt_now": 5,
@@ -904,16 +928,16 @@
         "rating_old": "",
         "time": "08:57:14",
         "scores": {
-          "score": 40.9,
+          "score": 41.5,
           "stars": 3.2,
           "total": 325,
-          "avg_return": 2.4,
+          "avg_return": 2.5,
           "return_pct": null,
-          "analyst_rank": 4468,
-          "success_rate": 40.9,
+          "analyst_rank": 4488,
+          "success_rate": 41.5,
           "stock_avg_return": 44.6,
           "stock_success_rate": 91.7,
-          "number_of_ranked_experts": 12616
+          "number_of_ranked_experts": 12630
         },
         "curr": "USD"
       },
@@ -929,42 +953,18 @@
         "rating_old": "",
         "time": "13:20:55",
         "scores": {
-          "score": 29.7,
-          "stars": 1.3,
+          "score": 30.7,
+          "stars": 1.9,
           "total": 192,
-          "avg_return": -0.6,
+          "avg_return": 0.2,
           "return_pct": null,
-          "analyst_rank": 9284,
-          "success_rate": 29.7,
+          "analyst_rank": 7848,
+          "success_rate": 30.7,
           "stock_avg_return": 0,
           "stock_success_rate": 0,
-          "number_of_ranked_experts": 12616
+          "number_of_ranked_experts": 12630
         },
         "curr": "USD"
-      },
-      {
-        "action_rt": "Maintains",
-        "pt_now": null,
-        "pt_old": null,
-        "firm": "Cantor Fitzgerald",
-        "analyst": "Andres Sheppard",
-        "slug": "andres-sheppard",
-        "date": "2026-05-11",
-        "rating_new": "Sell",
-        "rating_old": "",
-        "time": "14:50:38",
-        "scores": {
-          "score": 33.6,
-          "stars": 0.9,
-          "total": 229,
-          "avg_return": -1.3,
-          "return_pct": null,
-          "analyst_rank": 10240,
-          "success_rate": 33.6,
-          "stock_avg_return": -8.3,
-          "stock_success_rate": 44.4,
-          "number_of_ranked_experts": 12616
-        }
       }
     ],
     "priceTargets": {
@@ -5116,7 +5116,7 @@
           "H2"
         ],
         "marketcap": [
-          397557912,
+          464912765,
           1976813450,
           2215874469,
           4769009388,
@@ -5124,7 +5124,7 @@
           null
         ],
         "ev": [
-          5526456912,
+          5593811765,
           6903741450,
           5577496468,
           6787454388,
@@ -5132,7 +5132,7 @@
           null
         ],
         "lastCloseRatios": [
-          2.42,
+          2.83,
           21.37,
           31.500031,
           67.800067,
@@ -5140,7 +5140,7 @@
           null
         ],
         "ps": [
-          0.13271,
+          0.1552,
           0.646,
           1.089,
           2.014,
@@ -5156,7 +5156,7 @@
           null
         ],
         "evrevenue": [
-          1.84486,
+          1.86735,
           2.258,
           2.742,
           2.866,
@@ -5252,7 +5252,7 @@
           -3.38
         ],
         "earningsyield": [
-          -6.7101868,
+          -5.7380389,
           -1.19244,
           -0.9251,
           -0.24782,
@@ -5260,7 +5260,7 @@
           null
         ],
         "fcfyield": [
-          -3.5322703,
+          -3.0205279000000003,
           -0.54315,
           -0.51406,
           -0.42593,
@@ -5317,7 +5317,7 @@
           "H2"
         ],
         "marketcap": [
-          397557912,
+          464912765,
           2721295937,
           1976813450,
           2258081630,
@@ -5330,7 +5330,7 @@
           null
         ],
         "ev": [
-          5526456912,
+          5593811765,
           8177257936,
           6903741450,
           6637635630,
@@ -5343,7 +5343,7 @@
           null
         ],
         "lastCloseRatios": [
-          2.42,
+          2.83,
           18.78,
           21.37,
           32.100032,
@@ -5369,7 +5369,7 @@
           null
         ],
         "ps": [
-          0.13271,
+          0.1552,
           0.908,
           0.646,
           0.886,
@@ -5395,7 +5395,7 @@
           null
         ],
         "evrevenue": [
-          1.84486,
+          1.86735,
           2.73,
           2.258,
           2.605,
@@ -5486,7 +5486,7 @@
           -3.515
         ],
         "earningsyield": [
-          -6.710186,
+          -5.7380389,
           -0.73737,
           -1.19244,
           -1.19531,
@@ -5499,7 +5499,7 @@
           null
         ],
         "fcfyield": [
-          -3.5322703,
+          -3.0205279000000003,
           -0.51603,
           -0.54315,
           -0.60814,
@@ -5551,7 +5551,7 @@
           "H2"
         ],
         "marketcap": [
-          397557912,
+          464912765,
           1976813450,
           2215874469,
           4769009388,
@@ -5559,7 +5559,7 @@
           null
         ],
         "ev": [
-          5526456912,
+          5593811765,
           6903741450,
           5577496468,
           6787454388,
@@ -5567,7 +5567,7 @@
           null
         ],
         "lastCloseRatios": [
-          2.42,
+          2.83,
           21.37,
           31.500031,
           67.800067,
@@ -5575,7 +5575,7 @@
           null
         ],
         "ps": [
-          0.13271,
+          0.1552,
           0.646,
           1.089,
           2.014,
@@ -5591,7 +5591,7 @@
           null
         ],
         "evrevenue": [
-          1.84486,
+          1.86735,
           2.258,
           2.742,
           2.866,
@@ -5687,7 +5687,7 @@
           -3.38
         ],
         "earningsyield": [
-          -6.7101868,
+          -5.7380389,
           -1.19244,
           -0.9251,
           -0.24782,
@@ -5695,7 +5695,7 @@
           null
         ],
         "fcfyield": [
-          -3.5322703,
+          -3.0205279000000003,
           -0.54315,
           -0.51406,
           -0.42593,

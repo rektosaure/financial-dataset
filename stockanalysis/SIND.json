@@ -30,8 +30,8 @@
   "dividends": null,
   "statistics": {
     "valuation": {
-      "marketcap": "1,600,612,121",
-      "enterpriseValue": "1,296,080,529"
+      "marketcap": "1,749,875,553",
+      "enterpriseValue": "1,445,343,961"
     },
     "dates": {
       "earningsdate": "Nov 2, 2026",
@@ -43,7 +43,7 @@
       "sharesgrowthyoy": "13.437%",
       "sharesgrowthqoq": "19.716%",
       "sharesInsiders": "0.099%",
-      "sharesInstitutions": "13.701%",
+      "sharesInstitutions": "15.007%",
       "float": "35,679,630"
     },
     "ratios": {
@@ -51,8 +51,8 @@
       "peForward": "n/a",
       "ps": "n/a",
       "psForward": "n/a",
-      "pb": "5.138",
-      "ptbvRatio": "5.138",
+      "pb": "5.617",
+      "ptbvRatio": "5.617",
       "pfcf": "n/a",
       "pocf": "n/a",
       "pegRatio": "n/a"
@@ -91,10 +91,10 @@
     "stockPrice": {
       "beta": "n/a",
       "ch1y": "n/a",
-      "sma50": "12.289",
+      "sma50": "11.911",
       "sma200": "n/a",
-      "rsi": "42.507",
-      "averageVolume": "477,189"
+      "rsi": "49.834",
+      "averageVolume": "510,462"
     },
     "shortSelling": {
       "shortInterest": "395,559",
@@ -148,12 +148,12 @@
       "fcfPayoutRatio": "n/a",
       "buybackYield": "-13.437%",
       "totalReturn": "-13.437%",
-      "earningsYield": "-3.980%",
-      "fcfYield": "-2.456%"
+      "earningsYield": "-3.640%",
+      "fcfYield": "-2.246%"
     },
     "analystForecasts": {
       "priceTarget": "$18.40",
-      "priceTargetChange": "82.54%",
+      "priceTargetChange": "66.97%",
       "analystRatings": "Buy",
       "analystCount": "6",
       "revenue3y": "n/a",
@@ -182,13 +182,13 @@
       "stats": {
         "annual": {
           "epsNext": {
-            "last": -0.35179,
-            "this": -0.30581,
+            "last": -0.36429,
+            "this": -0.26265,
             "growth": null
           },
           "epsThis": {
             "last": null,
-            "this": -0.35179,
+            "this": -0.36429,
             "growth": null
           },
           "revenueNext": {
@@ -301,7 +301,7 @@
           "netIncome": [
             -10736141,
             -18694859,
-            -47000000,
+            -59000000,
             "[PRO]",
             "[PRO]"
           ],
@@ -322,7 +322,7 @@
           "adjustedEps": [
             null,
             null,
-            -0.35179,
+            -0.36429,
             "[PRO]",
             "[PRO]"
           ],
@@ -343,7 +343,7 @@
           "freeCashFlow": [
             null,
             null,
-            -69652500,
+            -72436670,
             "[PRO]",
             "[PRO]"
           ],
@@ -364,7 +364,7 @@
           "operatingIncome": [
             -10010413,
             -17548275,
-            -53400000,
+            -57660140,
             "[PRO]",
             "[PRO]"
           ],
@@ -722,9 +722,9 @@
       "eps": {
         "2026-12-31": {
           "no": 4,
-          "avg": -0.35179,
+          "avg": -0.36429,
           "low": -0.4,
-          "high": -0.26
+          "high": -0.3
         },
         "2027-12-31": "[PRO]",
         "2028-12-31": "[PRO]"
@@ -821,6 +821,19 @@
         "consensus": "Buy",
         "strongBuy": 3,
         "strongSell": 0
+      },
+      {
+        "buy": 3,
+        "date": "2026-12-03",
+        "hold": 0,
+        "sell": 0,
+        "month": "Dec '26",
+        "score": 7.5,
+        "total": 6,
+        "updated": "2026-12-03",
+        "consensus": "Buy",
+        "strongBuy": 3,
+        "strongSell": 0
       }
     ],
     "targets": {
@@ -829,31 +842,31 @@
       "count": 6,
       "median": 19,
       "average": 18.4,
-      "updated": "2026-09-22",
+      "updated": "2026-12-04",
       "filtered": {
         "1": {
           "low": 16.4,
           "high": 19,
-          "count": 5,
+          "count": 6,
           "median": 19,
-          "average": 18.28,
-          "updated": "2026-09-22"
+          "average": 18.4,
+          "updated": "2026-12-04"
         },
         "2": {
           "low": 16.4,
           "high": 19,
-          "count": 5,
+          "count": 6,
           "median": 19,
-          "average": 18.28,
-          "updated": "2026-09-22"
+          "average": 18.4,
+          "updated": "2026-12-04"
         },
         "3": {
           "low": 16.4,
           "high": 19,
-          "count": 5,
+          "count": 6,
           "median": 19,
-          "average": 18.28,
-          "updated": "2026-09-22"
+          "average": 18.4,
+          "updated": "2026-12-04"
         },
         "4": {
           "low": 16.4,
@@ -864,11 +877,11 @@
           "updated": "2026-09-22"
         },
         "5": {
-          "low": 19,
+          "low": 18,
           "high": 19,
-          "count": 3,
+          "count": 4,
           "median": 19,
-          "average": 19,
+          "average": 18.75,
           "updated": "2026-09-22"
         }
       },
@@ -895,16 +908,45 @@
           "t": "2026-10-01"
         },
         {
-          "c": 10.08,
+          "c": 10.46,
           "t": "2026-11-01"
         },
         {
+          "c": 11.02,
+          "t": "2026-12-01"
+        },
+        {
           "c": null,
-          "t": "2027-11-27"
+          "t": "2027-12-04"
         }
       ]
     },
     "ratings": [
+      {
+        "action_rt": "Reiterates",
+        "pt_now": 19,
+        "pt_old": null,
+        "firm": "RBC Capital",
+        "analyst": "Harrison Reynolds",
+        "slug": "harrison-reynolds",
+        "date": "2026-12-04",
+        "rating_new": "Buy",
+        "rating_old": "",
+        "time": "00:00:00",
+        "scores": {
+          "score": 45.3,
+          "stars": 3.5,
+          "total": 95,
+          "avg_return": 6,
+          "return_pct": null,
+          "analyst_rank": 3725,
+          "success_rate": 45.3,
+          "stock_avg_return": -24.6,
+          "stock_success_rate": 0,
+          "number_of_ranked_experts": 12633
+        },
+        "curr": "USD"
+      },
       {
         "action_rt": "Reiterates",
         "pt_now": 19,
@@ -917,41 +959,16 @@
         "rating_old": "",
         "time": "11:15:40",
         "scores": {
-          "score": 51.6,
+          "score": 56.2,
           "stars": 4.9,
           "total": 217,
-          "avg_return": 32.4,
+          "avg_return": 35.9,
           "return_pct": null,
-          "analyst_rank": 208,
-          "success_rate": 51.6,
-          "stock_avg_return": -36,
+          "analyst_rank": 192,
+          "success_rate": 56.2,
+          "stock_avg_return": -24.7,
           "stock_success_rate": 0,
-          "number_of_ranked_experts": 12607
-        },
-        "curr": "USD"
-      },
-      {
-        "action_rt": "Maintains",
-        "pt_now": 19,
-        "pt_old": null,
-        "firm": "RBC Capital",
-        "analyst": "Harrison Reynolds",
-        "slug": "harrison-reynolds",
-        "date": "2026-09-15",
-        "rating_new": "Buy",
-        "rating_old": "",
-        "time": "00:00:00",
-        "scores": {
-          "score": 20.9,
-          "stars": 0.5,
-          "total": 91,
-          "avg_return": -5.5,
-          "return_pct": null,
-          "analyst_rank": 11300,
-          "success_rate": 20.9,
-          "stock_avg_return": -36,
-          "stock_success_rate": 0,
-          "number_of_ranked_experts": 12607
+          "number_of_ranked_experts": 12633
         },
         "curr": "USD"
       },
@@ -967,16 +984,16 @@
         "rating_old": "",
         "time": "13:26:02",
         "scores": {
-          "score": 52.3,
+          "score": 53.1,
           "stars": 4.7,
-          "total": 285,
-          "avg_return": 12.1,
+          "total": 286,
+          "avg_return": 13.2,
           "return_pct": null,
-          "analyst_rank": 749,
-          "success_rate": 52.3,
-          "stock_avg_return": -40.1,
+          "analyst_rank": 793,
+          "success_rate": 53.1,
+          "stock_avg_return": -29.5,
           "stock_success_rate": 0,
-          "number_of_ranked_experts": 12607
+          "number_of_ranked_experts": 12633
         },
         "curr": "USD"
       },
@@ -992,16 +1009,16 @@
         "rating_old": "",
         "time": "11:25:53",
         "scores": {
-          "score": 69.7,
+          "score": 70.9,
           "stars": 5,
-          "total": 109,
-          "avg_return": 50.8,
+          "total": 110,
+          "avg_return": 53.7,
           "return_pct": null,
-          "analyst_rank": 99,
-          "success_rate": 69.7,
-          "stock_avg_return": -41.6,
+          "analyst_rank": 113,
+          "success_rate": 70.9,
+          "stock_avg_return": -31.3,
           "stock_success_rate": 0,
-          "number_of_ranked_experts": 12607
+          "number_of_ranked_experts": 12633
         },
         "curr": "USD"
       },
@@ -1017,16 +1034,16 @@
         "rating_old": "",
         "time": "12:21:14",
         "scores": {
-          "score": 64.3,
+          "score": 69.5,
           "stars": 5,
           "total": 210,
-          "avg_return": 42.6,
+          "avg_return": 47.8,
           "return_pct": null,
-          "analyst_rank": 64,
-          "success_rate": 64.3,
-          "stock_avg_return": -40.2,
+          "analyst_rank": 44,
+          "success_rate": 69.5,
+          "stock_avg_return": -29.6,
           "stock_success_rate": 0,
-          "number_of_ranked_experts": 12607
+          "number_of_ranked_experts": 12633
         },
         "curr": "USD"
       }
@@ -1166,12 +1183,12 @@
           -10010413
         ],
         "marketcap": [
-          1600612121,
+          1749875553,
           null,
           null
         ],
         "ev": [
-          1296080529,
+          1445343961,
           null,
           null
         ]
@@ -1704,12 +1721,12 @@
           933199
         ],
         "marketcap": [
-          1600612121,
+          1749875553,
           null,
           null
         ],
         "ev": [
-          1296080529,
+          1445343961,
           null,
           null
         ]
@@ -2196,12 +2213,12 @@
           933199
         ],
         "marketcap": [
-          1600612121,
+          1749875553,
           null,
           null
         ],
         "ev": [
-          1296080529,
+          1445343961,
           null,
           null
         ]
@@ -2320,12 +2337,12 @@
           -86260
         ],
         "marketcap": [
-          1600612121,
+          1749875553,
           null,
           null
         ],
         "ev": [
-          1296080529,
+          1445343961,
           null,
           null
         ]
@@ -2628,12 +2645,12 @@
           -86260
         ],
         "marketcap": [
-          1600612121,
+          1749875553,
           null,
           null
         ],
         "ev": [
-          1296080529,
+          1445343961,
           null,
           null
         ]
@@ -2707,12 +2724,12 @@
           null
         ],
         "marketcap": [
-          1600612121,
+          1749875553,
           null,
           null
         ],
         "ev": [
-          1296080529,
+          1445343961,
           null,
           null
         ]
@@ -2746,7 +2763,7 @@
           "Q1"
         ],
         "marketcap": [
-          1600612121,
+          1749875553,
           2191314213,
           1787232156,
           null,
@@ -2755,7 +2772,7 @@
           null
         ],
         "ev": [
-          1296080529,
+          1445343961,
           1988048063,
           1769898676,
           null,
@@ -2764,7 +2781,7 @@
           null
         ],
         "lastCloseRatios": [
-          10.08,
+          11.02,
           13.8,
           12,
           null,
@@ -2773,7 +2790,7 @@
           null
         ],
         "pb": [
-          5.13818,
+          5.61733,
           7.034,
           8.639,
           null,
@@ -2782,7 +2799,7 @@
           null
         ],
         "ptbvRatio": [
-          5.13818,
+          5.61733,
           7.034,
           8.639,
           null,
@@ -2863,7 +2880,7 @@
           null
         ],
         "earningsyield": [
-          -0.0397963,
+          -0.0364017,
           -0.02095,
           -0.01856,
           null,
@@ -2872,7 +2889,7 @@
           null
         ],
         "fcfyield": [
-          -0.0245592,
+          -0.022464300000000003,
           -0.01642,
           -0.0138,
           null,
@@ -2957,12 +2974,12 @@
           null
         ],
         "marketcap": [
-          1600612121,
+          1749875553,
           null,
           null
         ],
         "ev": [
-          1296080529,
+          1445343961,
           null,
           null
         ]

@@ -30,8 +30,8 @@
   "dividends": null,
   "statistics": {
     "valuation": {
-      "marketcap": "218,906,909",
-      "enterpriseValue": "136,864,909"
+      "marketcap": "166,944,158",
+      "enterpriseValue": "84,902,158"
     },
     "dates": {
       "earningsdate": "Nov 16, 2026",
@@ -43,11 +43,11 @@
       "sharesgrowthyoy": "45.755%",
       "sharesgrowthqoq": "0.007%",
       "sharesInsiders": "19.566%",
-      "sharesInstitutions": "8.741%",
+      "sharesInstitutions": "8.745%",
       "float": "63,086,545"
     },
     "ratios": {
-      "pe": "0.349",
+      "pe": "0.266",
       "peForward": "n/a",
       "ps": "n/a",
       "psForward": "n/a",
@@ -58,7 +58,7 @@
       "pegRatio": "n/a"
     },
     "evRatios": {
-      "evEarnings": "0.24",
+      "evEarnings": "0.15",
       "evSales": "n/a",
       "evEbitda": "n/a",
       "evEbit": "n/a",
@@ -77,7 +77,7 @@
       "roa": "1,217.071%",
       "roic": "n/a",
       "roce": "-55.726%",
-      "wacc": "n/a",
+      "wacc": "15.433%",
       "revPerEmployee": "n/a",
       "profitPerEmployee": "116,196,200",
       "employees": "5",
@@ -89,19 +89,19 @@
       "taxrate": "n/a"
     },
     "stockPrice": {
-      "beta": "n/a",
-      "ch1y": "-54.38%",
-      "sma50": "2.669",
-      "sma200": "4.614",
-      "rsi": "41.953",
-      "averageVolume": "314,490"
+      "beta": "1.979",
+      "ch1y": "-72.50%",
+      "sma50": "2.448",
+      "sma200": "4.549",
+      "rsi": "33.039",
+      "averageVolume": "369,208"
     },
     "shortSelling": {
       "shortInterest": "2,102,171",
       "shortPriorMonth": "2,186,751",
       "shortShares": "1.901%",
       "shortFloat": "3.332%",
-      "shortRatio": "6.360"
+      "shortRatio": "6.480"
     },
     "incomeStatement": {
       "revenue": "n/a",
@@ -148,12 +148,12 @@
       "fcfPayoutRatio": "n/a",
       "buybackYield": "-45.755%",
       "totalReturn": "-45.755%",
-      "earningsYield": "286.399%",
-      "fcfYield": "-12.413%"
+      "earningsYield": "375.544%",
+      "fcfYield": "-16.277%"
     },
     "analystForecasts": {
-      "priceTarget": "$16.40",
-      "priceTargetChange": "728.28%",
+      "priceTarget": "$15.60",
+      "priceTargetChange": "933.11%",
       "analystRatings": "Strong Buy",
       "analystCount": "5",
       "revenue3y": "n/a",
@@ -183,7 +183,7 @@
         "annual": {
           "epsNext": {
             "last": 0.255,
-            "this": -0.27667,
+            "this": -0.31,
             "growth": null
           },
           "epsThis": {
@@ -411,7 +411,7 @@
             "[PRO]"
           ],
           "eps": [
-            -0.042488,
+            -0.062884,
             4.945321,
             -0.064467,
             -0.163699,
@@ -853,12 +853,12 @@
       }
     ],
     "targets": {
-      "low": 8,
+      "low": 6,
       "high": 25,
       "count": 4,
       "median": 19,
-      "average": 15.5,
-      "updated": "2026-11-20",
+      "average": 14.5,
+      "updated": "2026-12-03",
       "filtered": {
         "1": {
           "low": 8,
@@ -897,13 +897,9 @@
           "updated": ""
         }
       },
-      "warning": "NKLR's stock price has decreased by -54.38% in the past year and price targets may not have had time to catch up.",
+      "warning": "NKLR's stock price has decreased by 72.5% in the past year and price targets may not have had time to catch up.",
       "currency": "USD",
       "chart": [
-        {
-          "c": 4.66,
-          "t": "2025-11-01"
-        },
         {
           "c": 4.62,
           "t": "2025-12-01"
@@ -949,16 +945,45 @@
           "t": "2026-10-01"
         },
         {
-          "c": 1.98,
+          "c": 1.92,
           "t": "2026-11-01"
         },
         {
+          "c": 1.51,
+          "t": "2026-12-01"
+        },
+        {
           "c": null,
-          "t": "2027-11-27"
+          "t": "2027-12-04"
         }
       ]
     },
     "ratings": [
+      {
+        "action_rt": "Maintains",
+        "pt_now": 6,
+        "pt_old": 10,
+        "firm": "Canaccord Genuity",
+        "analyst": "George Gianarikas",
+        "slug": "george-gianarikas",
+        "date": "2026-12-03",
+        "rating_new": "Buy",
+        "rating_old": "",
+        "time": "00:00:00",
+        "scores": {
+          "score": 34.9,
+          "stars": 0.4,
+          "total": 410,
+          "avg_return": -3.1,
+          "return_pct": null,
+          "analyst_rank": 11733,
+          "success_rate": 34.9,
+          "stock_avg_return": -67.1,
+          "stock_success_rate": 0,
+          "number_of_ranked_experts": 12632
+        },
+        "curr": "USD"
+      },
       {
         "action_rt": "Maintains",
         "pt_now": 8,
@@ -971,16 +996,16 @@
         "rating_old": "",
         "time": "11:56:35",
         "scores": {
-          "score": 26.2,
+          "score": 27.9,
           "stars": 4.5,
           "total": 61,
-          "avg_return": 27.1,
+          "avg_return": 29.5,
           "return_pct": null,
-          "analyst_rank": 1154,
-          "success_rate": 26.2,
-          "stock_avg_return": -33.6,
+          "analyst_rank": 1188,
+          "success_rate": 27.9,
+          "stock_avg_return": -45.5,
           "stock_success_rate": 0,
-          "number_of_ranked_experts": 12607
+          "number_of_ranked_experts": 12632
         },
         "curr": "USD"
       },
@@ -997,40 +1022,15 @@
         "time": "13:10:09",
         "scores": {
           "score": 18.7,
-          "stars": 0.4,
+          "stars": 0.3,
           "total": 91,
-          "avg_return": -6.5,
+          "avg_return": -7.4,
           "return_pct": null,
-          "analyst_rank": 11509,
+          "analyst_rank": 11833,
           "success_rate": 18.7,
-          "stock_avg_return": -37.8,
+          "stock_avg_return": -49.6,
           "stock_success_rate": 0,
-          "number_of_ranked_experts": 12607
-        },
-        "curr": "USD"
-      },
-      {
-        "action_rt": "Reiterates",
-        "pt_now": 10,
-        "pt_old": null,
-        "firm": "Canaccord Genuity",
-        "analyst": "George Gianarikas",
-        "slug": "george-gianarikas",
-        "date": "2026-04-17",
-        "rating_new": "Buy",
-        "rating_old": "",
-        "time": "11:40:30",
-        "scores": {
-          "score": 31.9,
-          "stars": 0.2,
-          "total": 408,
-          "avg_return": -6.2,
-          "return_pct": null,
-          "analyst_rank": 12148,
-          "success_rate": 31.9,
-          "stock_avg_return": -59.4,
-          "stock_success_rate": 0,
-          "number_of_ranked_experts": 12607
+          "number_of_ranked_experts": 12632
         },
         "curr": "USD"
       },
@@ -1047,15 +1047,15 @@
         "time": "13:15:35",
         "scores": {
           "score": 47.8,
-          "stars": 4.6,
+          "stars": 4.5,
           "total": 362,
-          "avg_return": 9.9,
+          "avg_return": 10.1,
           "return_pct": null,
-          "analyst_rank": 1008,
+          "analyst_rank": 1175,
           "success_rate": 47.8,
-          "stock_avg_return": -56.9,
+          "stock_avg_return": -58.5,
           "stock_success_rate": 0,
-          "number_of_ranked_experts": 12607
+          "number_of_ranked_experts": 12632
         },
         "curr": "USD"
       }
@@ -1063,9 +1063,9 @@
     "priceTargets": {
       "source": "spg",
       "currency": "USD",
-      "avg": 16.4,
+      "avg": 15.6,
       "median": 19,
-      "low": 8,
+      "low": 6,
       "high": 25,
       "numPriceTargets": 5
     },
@@ -3599,25 +3599,25 @@
           "Q4"
         ],
         "marketcap": [
-          218906909,
+          166944158,
           510514380,
           288516025,
           null
         ],
         "ev": [
-          136864909,
+          84902158,
           512245378.99999994,
           null,
           null
         ],
         "lastCloseRatios": [
-          1.98,
+          1.54,
           4.62,
           9.89,
           null
         ],
         "pe": [
-          0.34916,
+          0.26628,
           0.946,
           null,
           null
@@ -3683,13 +3683,13 @@
           -20.82
         ],
         "earningsyield": [
-          2.8639934,
+          3.7554371,
           1.05682,
           -0.00012,
           null
         ],
         "fcfyield": [
-          -0.1241304,
+          -0.16276700000000002,
           -0.02038,
           -0.00015,
           null
@@ -3745,7 +3745,7 @@
           "Q1"
         ],
         "marketcap": [
-          218906909,
+          166944158,
           374598078,
           543664467,
           512724398.99999994,
@@ -3759,7 +3759,7 @@
           null
         ],
         "ev": [
-          136864909,
+          84902158,
           287013078,
           443868467,
           514455397.99999994,
@@ -3773,7 +3773,7 @@
           null
         ],
         "lastCloseRatios": [
-          1.98,
+          1.51,
           3.39,
           4.92,
           4.64,
@@ -3787,7 +3787,7 @@
           null
         ],
         "pe": [
-          0.34916,
+          0.26628,
           0.645,
           null,
           null,
@@ -3941,7 +3941,7 @@
           null
         ],
         "earningsyield": [
-          2.8639934,
+          3.7554351,
           1.55094,
           0.95089,
           1.04123,
@@ -3955,7 +3955,7 @@
           null
         ],
         "fcfyield": [
-          -0.1241304,
+          -0.16276700000000002,
           -0.07254,
           -0.03346,
           -0.02807,
@@ -4003,25 +4003,25 @@
           "Q4"
         ],
         "marketcap": [
-          218906909,
+          166944158,
           510514380,
           288516025,
           null
         ],
         "ev": [
-          136864909,
+          84902158,
           512245378.99999994,
           null,
           null
         ],
         "lastCloseRatios": [
-          1.98,
+          1.51,
           4.62,
           9.89,
           null
         ],
         "pe": [
-          0.34916,
+          0.26628,
           0.946,
           null,
           null
@@ -4087,13 +4087,13 @@
           -20.82
         ],
         "earningsyield": [
-          2.8639934,
+          3.7554351,
           1.05682,
           -0.00012,
           null
         ],
         "fcfyield": [
-          -0.1241304,
+          -0.16276700000000002,
           -0.02038,
           -0.00015,
           null

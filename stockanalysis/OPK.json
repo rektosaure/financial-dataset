@@ -30,8 +30,8 @@
   "dividends": null,
   "statistics": {
     "valuation": {
-      "marketcap": "1,366,211,918",
-      "enterpriseValue": "1,497,823,918"
+      "marketcap": "1,291,961,270",
+      "enterpriseValue": "1,423,573,270"
     },
     "dates": {
       "earningsdate": "Nov 4, 2026",
@@ -43,23 +43,23 @@
       "sharesgrowthyoy": "3.812%",
       "sharesgrowthqoq": "n/a",
       "sharesInsiders": "43.440%",
-      "sharesInstitutions": "25.733%",
+      "sharesInstitutions": "25.728%",
       "float": "319,917,459"
     },
     "ratios": {
       "pe": "n/a",
       "peForward": "n/a",
-      "ps": "2.089",
-      "psForward": "5.074",
-      "pb": "1.224",
-      "ptbvRatio": "6.580",
+      "ps": "1.975",
+      "psForward": "4.798",
+      "pb": "1.157",
+      "ptbvRatio": "6.222",
       "pfcf": "n/a",
       "pocf": "n/a",
       "pegRatio": "n/a"
     },
     "evRatios": {
       "evEarnings": "n/a",
-      "evSales": "2.29",
+      "evSales": "2.18",
       "evEbitda": "n/a",
       "evEbit": "n/a",
       "evFcf": "n/a"
@@ -77,7 +77,7 @@
       "roa": "-7.640%",
       "roic": "-14.311%",
       "roce": "-10.566%",
-      "wacc": "11.166%",
+      "wacc": "10.842%",
       "revPerEmployee": "287,515",
       "profitPerEmployee": "-65,079",
       "employees": "2,275",
@@ -89,18 +89,18 @@
       "taxrate": "n/a"
     },
     "stockPrice": {
-      "beta": "1.528",
-      "ch1y": "37.31%",
-      "sma50": "1.616",
-      "sma200": "1.383",
-      "rsi": "66.106",
-      "averageVolume": "3,611,218"
+      "beta": "1.461",
+      "ch1y": "27.01%",
+      "sma50": "1.632",
+      "sma200": "1.398",
+      "rsi": "52.357",
+      "averageVolume": "3,893,387"
     },
     "shortSelling": {
-      "shortInterest": "32,849,261",
-      "shortPriorMonth": "34,009,478",
-      "shortShares": "4.424%",
-      "shortFloat": "10.268%",
+      "shortInterest": "34,392,894",
+      "shortPriorMonth": "32,849,261",
+      "shortShares": "4.632%",
+      "shortFloat": "10.751%",
       "shortRatio": "5.900"
     },
     "incomeStatement": {
@@ -148,12 +148,12 @@
       "fcfPayoutRatio": "n/a",
       "buybackYield": "-3.812%",
       "totalReturn": "-3.812%",
-      "earningsYield": "-10.634%",
-      "fcfYield": "-9.906%"
+      "earningsYield": "-11.245%",
+      "fcfYield": "-10.475%"
     },
     "analystForecasts": {
       "priceTarget": "$4.15",
-      "priceTargetChange": "125.54%",
+      "priceTargetChange": "138.51%",
       "analystRatings": "Buy",
       "analystCount": "6",
       "revenue3y": "-22.23%",
@@ -823,19 +823,6 @@
     "recommendations": [
       {
         "buy": 3,
-        "date": "2025-10-30",
-        "hold": 1,
-        "sell": 0,
-        "month": "Oct '25",
-        "score": 5.833333333333333,
-        "total": 6,
-        "updated": "2025-10-30",
-        "consensus": "Buy",
-        "strongBuy": 2,
-        "strongSell": 0
-      },
-      {
-        "buy": 3,
         "date": "2025-11-20",
         "hold": 2,
         "sell": 0,
@@ -976,6 +963,19 @@
         "consensus": "Buy",
         "strongBuy": 2,
         "strongSell": 0
+      },
+      {
+        "buy": 3,
+        "date": "2026-12-02",
+        "hold": 1,
+        "sell": 0,
+        "month": "Dec '26",
+        "score": 5.833333333333333,
+        "total": 6,
+        "updated": "2026-12-02",
+        "consensus": "Buy",
+        "strongBuy": 2,
+        "strongSell": 0
       }
     ],
     "targets": {
@@ -1011,8 +1011,12 @@
           "updated": "2026-11-16"
         },
         "4": {
-          "count": 0,
-          "updated": ""
+          "low": 4,
+          "high": 4,
+          "count": 1,
+          "median": 4,
+          "average": 4,
+          "updated": "2026-11-05"
         },
         "5": {
           "count": 0,
@@ -1021,10 +1025,6 @@
       },
       "currency": "USD",
       "chart": [
-        {
-          "c": 1.36,
-          "t": "2025-11-01"
-        },
         {
           "c": 1.26,
           "t": "2025-12-01"
@@ -1070,12 +1070,16 @@
           "t": "2026-10-01"
         },
         {
-          "c": 1.84,
+          "c": 1.88,
           "t": "2026-11-01"
         },
         {
+          "c": 1.77,
+          "t": "2026-12-01"
+        },
+        {
           "c": null,
-          "t": "2027-11-27"
+          "t": "2027-12-04"
         }
       ]
     },
@@ -1092,16 +1096,16 @@
         "rating_old": "",
         "time": "13:30:18",
         "scores": {
-          "score": 43.2,
-          "stars": 3.3,
+          "score": 45.4,
+          "stars": 3.6,
           "total": 491,
-          "avg_return": 2,
+          "avg_return": 2.8,
           "return_pct": null,
-          "analyst_rank": 4228,
-          "success_rate": 43.2,
-          "stock_avg_return": 21,
-          "stock_success_rate": 42.4,
-          "number_of_ranked_experts": 12607
+          "analyst_rank": 3566,
+          "success_rate": 45.4,
+          "stock_avg_return": 22,
+          "stock_success_rate": 45.5,
+          "number_of_ranked_experts": 12630
         },
         "curr": "USD"
       },
@@ -1126,7 +1130,7 @@
           "success_rate": null,
           "stock_avg_return": 0,
           "stock_success_rate": 0,
-          "number_of_ranked_experts": 12607
+          "number_of_ranked_experts": 12630
         }
       },
       {
@@ -1141,16 +1145,16 @@
         "rating_old": "",
         "time": "12:29:15",
         "scores": {
-          "score": 33.5,
-          "stars": 3.9,
-          "total": 487,
-          "avg_return": 4.8,
+          "score": 36.9,
+          "stars": 4.4,
+          "total": 482,
+          "avg_return": 9.5,
           "return_pct": null,
-          "analyst_rank": 2796,
-          "success_rate": 33.5,
-          "stock_avg_return": 2.4,
-          "stock_success_rate": 47.1,
-          "number_of_ranked_experts": 12607
+          "analyst_rank": 1402,
+          "success_rate": 36.9,
+          "stock_avg_return": 7.7,
+          "stock_success_rate": 58.8,
+          "number_of_ranked_experts": 12630
         },
         "curr": "USD"
       },
@@ -1166,16 +1170,16 @@
         "rating_old": "",
         "time": "11:50:12",
         "scores": {
-          "score": 38.3,
-          "stars": 0.3,
-          "total": 494,
-          "avg_return": -4.4,
+          "score": 41,
+          "stars": 0.4,
+          "total": 503,
+          "avg_return": -2.6,
           "return_pct": null,
-          "analyst_rank": 11929,
-          "success_rate": 38.3,
-          "stock_avg_return": 1.5,
-          "stock_success_rate": 52.4,
-          "number_of_ranked_experts": 12607
+          "analyst_rank": 11559,
+          "success_rate": 41,
+          "stock_avg_return": 10.1,
+          "stock_success_rate": 61.9,
+          "number_of_ranked_experts": 12630
         },
         "curr": "USD"
       },
@@ -1200,7 +1204,7 @@
           "success_rate": null,
           "stock_avg_return": 0,
           "stock_success_rate": 0,
-          "number_of_ranked_experts": 12607
+          "number_of_ranked_experts": 12630
         },
         "curr": "USD"
       }
@@ -7516,7 +7520,7 @@
           "Q4"
         ],
         "marketcap": [
-          1366211918,
+          1291961270,
           967303613,
           989016397,
           1167315365,
@@ -7524,7 +7528,7 @@
           3276087931
         ],
         "ev": [
-          1497823918,
+          1423573270,
           950751612,
           1101253396,
           1336551364,
@@ -7532,7 +7536,7 @@
           3372265931
         ],
         "lastCloseRatios": [
-          1.84,
+          1.74,
           1.26,
           1.47,
           1.51,
@@ -7548,7 +7552,7 @@
           103.611
         ],
         "ps": [
-          2.0887,
+          1.97519,
           1.594,
           1.387,
           1.352,
@@ -7556,7 +7560,7 @@
           1.846
         ],
         "pb": [
-          1.22401,
+          1.15749,
           0.763,
           0.724,
           0.84,
@@ -7564,7 +7568,7 @@
           1.944
         ],
         "ptbvRatio": [
-          6.57965,
+          6.22206,
           13.362,
           40.232,
           null,
@@ -7596,7 +7600,7 @@
           55.8
         ],
         "evrevenue": [
-          2.28991,
+          2.1764,
           1.567,
           1.544,
           1.548,
@@ -7732,7 +7736,7 @@
           -0.007
         ],
         "earningsyield": [
-          -0.1063429,
+          -0.1124546,
           -0.23331,
           -0.05382,
           -0.16179,
@@ -7740,7 +7744,7 @@
           -0.0092
         ],
         "fcfyield": [
-          -0.09905860000000001,
+          -0.1047516,
           -0.19727,
           -0.21081,
           -0.0381,
@@ -7827,7 +7831,7 @@
           "Q4"
         ],
         "marketcap": [
-          1366211918,
+          1291961270,
           1201588442,
           1132638384,
           865336672,
@@ -7850,7 +7854,7 @@
           3276087931
         ],
         "ev": [
-          1497823918,
+          1423573270,
           1298910442,
           1197703384,
           897709671,
@@ -7873,7 +7877,7 @@
           3372265931
         ],
         "lastCloseRatios": [
-          1.84,
+          1.74,
           1.61,
           1.5,
           1.14,
@@ -7942,7 +7946,7 @@
           103.611
         ],
         "ps": [
-          2.0887,
+          1.97519,
           3.554,
           null,
           2.63,
@@ -7965,7 +7969,7 @@
           1.846
         ],
         "pb": [
-          1.22401,
+          1.15749,
           1.077,
           0.956,
           0.718,
@@ -7988,7 +7992,7 @@
           1.944
         ],
         "ptbvRatio": [
-          6.57965,
+          6.22206,
           5.787,
           37.648,
           27.922,
@@ -8080,7 +8084,7 @@
           55.8
         ],
         "evrevenue": [
-          2.28991,
+          2.1764,
           3.842,
           null,
           2.728,
@@ -8494,7 +8498,7 @@
           -0.007
         ],
         "earningsyield": [
-          -0.1063429,
+          -0.1124546,
           -0.11621,
           null,
           -0.07451,
@@ -8517,7 +8521,7 @@
           -0.0092
         ],
         "fcfyield": [
-          -0.09905860000000001,
+          -0.1047516,
           -0.07393,
           null,
           -0.10113,
@@ -8589,7 +8593,7 @@
           "Q4"
         ],
         "marketcap": [
-          1366211918,
+          1291961270,
           967303613,
           989016397,
           1167315365,
@@ -8597,7 +8601,7 @@
           3276087931
         ],
         "ev": [
-          1497823918,
+          1423573270,
           950751612,
           1101253396,
           1336551364,
@@ -8605,7 +8609,7 @@
           3372265931
         ],
         "lastCloseRatios": [
-          1.84,
+          1.74,
           1.26,
           1.47,
           1.51,
@@ -8621,7 +8625,7 @@
           103.611
         ],
         "ps": [
-          2.0887,
+          1.97519,
           1.594,
           1.387,
           1.352,
@@ -8629,7 +8633,7 @@
           1.846
         ],
         "pb": [
-          1.22401,
+          1.15749,
           0.763,
           0.724,
           0.84,
@@ -8637,7 +8641,7 @@
           1.944
         ],
         "ptbvRatio": [
-          6.57965,
+          6.22206,
           13.362,
           40.232,
           null,
@@ -8669,7 +8673,7 @@
           55.8
         ],
         "evrevenue": [
-          2.28991,
+          2.1764,
           1.567,
           1.544,
           1.548,
@@ -8805,7 +8809,7 @@
           -0.007
         ],
         "earningsyield": [
-          -0.1063429,
+          -0.1124546,
           -0.23331,
           -0.05382,
           -0.16179,
@@ -8813,7 +8817,7 @@
           -0.0092
         ],
         "fcfyield": [
-          -0.09905860000000001,
+          -0.1047516,
           -0.19727,
           -0.21081,
           -0.0381,
