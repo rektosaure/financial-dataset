@@ -1191,6 +1191,24 @@
       ]
     },
     {
+      "key": "usa_consumption",
+      "title": "US Personal Consumption",
+      "category": "US Economy",
+      "description": "U.S. real personal consumption expenditures.",
+      "resources": [
+        {
+          "path": "macro-us/usa_consumption.csv",
+          "format": "csv",
+          "granularities": [
+            "monthly"
+          ],
+          "refresh_intervals": [
+            "12h"
+          ]
+        }
+      ]
+    },
+    {
       "key": "usa_sbo",
       "title": "US Small Business",
       "category": "US Economy",

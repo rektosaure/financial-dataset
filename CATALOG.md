@@ -95,4 +95,5 @@ Machine-readable catalog: [`CATALOG.json`](CATALOG.json).
 | US ISM Services | ISM services index and components including activity, employment, orders, inventories and prices. | Monthly | Every 12 hours | CSV | [`macro-us/usa_nmi.csv`](macro-us/usa_nmi.csv) |
 | US ISM Services Reports | Monthly ISM services reports with structured report sections and text. | Monthly | Every 12 hours | JSON | [`macro-us/usa_nmi_reports.json`](macro-us/usa_nmi_reports.json) |
 | US Labor Market | Jobless claims, unemployment rates, payrolls and employment by major sector. | Weekly, Monthly | Every 8 hours, Every 12 hours | CSV | [`macro-us/usa_labor_market.csv`](macro-us/usa_labor_market.csv) |
+| US Personal Consumption | U.S. real personal consumption expenditures. | Monthly | Every 12 hours | CSV | [`macro-us/usa_consumption.csv`](macro-us/usa_consumption.csv) |
 | US Small Business | NFIB small-business optimism and survey indicators for expectations, hiring, investment and credit. | Monthly | Every 12 hours | CSV | [`macro-us/usa_sbo.csv`](macro-us/usa_sbo.csv) |
