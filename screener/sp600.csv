@@ -5,7 +5,6 @@ AAT,American Assets Trust,Real Estate,Diversified REITs,"San Diego, California",
 ABCB,Ameris Bancorp,Financials,Regional Banks,"Atlanta, Georgia",0000351569
 ABG,Asbury Automotive Group,Consumer Discretionary,Automotive Retail,"Duluth, Georgia",0001144980
 ABM,"ABM Industries, Inc.",Industrials,Environmental & Facilities Services,"New York City, New York",0000771497
-ABR,Arbor Realty Trust,Financials,Mortgage REITs,"Uniondale, New York",0001253986
 ACAD,Acadia Pharmaceuticals,Health Care,Pharmaceuticals,"San Diego, California",0001070494
 ACHC,Acadia Healthcare,Health Care,Health Care Facilities,"Franklin, Tennessee",0001520697
 ACIW,ACI Worldwide,Information Technology,Application Software,"Miami, Florida",0000935036
@@ -58,6 +57,7 @@ ATEN,"A10 Networks, Inc.",Information Technology,Systems Software,"San Jose, Cal
 ATMU,Atmus Filtration Technologies Inc.,Industrials,Industrial Machinery & Supplies & Components,"Nashville, Tennessee",0001921963
 AUB,"Atlantic Union Bankshares, Corp.",Financials,Regional Banks,"Richmond, Virginia",0000883948
 AVA,Avista Corporation,Utilities,Multi-Utilities,"Spokane, Washington",0000104918
+AVPT,AvePoint,Information Technology,Systems Software,"Jersey City, New Jersey",0001777921
 AWI,"Armstrong World Industries, Inc.",Industrials,Building Products,"Lancaster, Pennsylvania",0000007431
 AWR,American States Water Company,Utilities,Water Utilities,"San Dimas, California",0001056903
 AX,"Axos Financial, Inc.",Financials,Regional Banks,"Las Vegas, Nevada",0001299709
@@ -219,7 +219,6 @@ GBX,"The Greenbrier Companies, Inc.",Industrials,Construction Machinery & Heavy 
 GEO,"GEO Group, Inc.",Industrials,Environmental & Facilities Services,"Boca Raton, Florida",0000923796
 GFF,Griffon Corporation,Industrials,Building Products,"New York City, New York",0000050725
 GIII,"G-III Apparel Group, Ltd.",Consumer Discretionary,"Apparel, Accessories & Luxury Goods","New York City, New York",0000821002
-GKOS,Glaukos Corp.,Health Care,Health Care Equipment,"San Clemente, California",0001192448
 GNL,"Global Net Lease, Inc.",Real Estate,Diversified REITs,"New York City, New York",0001526113
 GNW,"Genworth Financial, Inc.",Financials,Multi-line Insurance,"Henrico County, Virginia",0001276520
 GO,Grocery Outlet,Consumer Staples,Food Retail,"Emeryville, California",0001771515
@@ -255,6 +254,7 @@ HTH,Hilltop Holdings Inc.,Financials,Regional Banks,"Dallas, Texas",0001265131
 HTLD,"Heartland Express, Inc.",Industrials,Cargo Ground Transportation,"North Liberty, Iowa",0000799233
 HTO,H2O America,Utilities,Water Utilities,"San Jose, California",0000766829
 HUBG,"Hub Group, Inc.",Industrials,Air Freight & Logistics,"Oak Brook, Illinois",0000940942
+HURN,Huron Consulting Group,Industrials,Research & Consulting Services,"Chicago, Illinois",0001289848
 HWKN,"Hawkins, Inc.",Materials,Commodity Chemicals,"Roseville, Minnesota",0000046250
 HZO,"MarineMax, Inc.",Consumer Discretionary,Other Specialty Retail,"Clearwater, Florida",0001057060
 IART,Integra Lifesciences Holdings,Health Care,Health Care Equipment,"Princeton, New Jersey",0000917520
@@ -263,7 +263,6 @@ ICHR,"Ichor Holdings, Ltd.",Information Technology,Semiconductor Materials & Equ
 ICUI,ICU Medical,Health Care,Health Care Supplies,"San Clemente, California",0000883984
 IIPR,"Innovative Industrial Properties, Inc.",Real Estate,Industrial REITs,"Park City, Utah",0001677576
 INDB,Independent Bank Corp.,Financials,Regional Banks,"Rockland, Massachusetts",0000776901
-INDV,Indivior,Health Care,Pharmaceuticals,"Chesterfield County, Virginia",0001625297
 INSP,"Inspire Medical Systems, Inc.",Health Care,Health Care Equipment,"Golden Valley, Minnesota",0001609550
 INSW,"International Seaways, Inc.",Energy,Oil & Gas Storage & Transportation,"New York City, New York",0001679049
 INVA,"Innoviva, Inc.",Health Care,Pharmaceuticals,"Burlingame, California",0001080014
@@ -310,6 +309,7 @@ LKQ,LKQ Corporation,Consumer Discretionary,Distributors,"Nashville, Tennessee",0
 LMAT,LeMaitre Vascular,Health Care,Health Care Equipment,"Burlington, Massachusetts",0001158895
 LNC,Lincoln Financial,Financials,Multi-line Insurance,"Radnor, Pennsylvania",0000059558
 LNN,Lindsay Corporation,Materials,Agricultural & Farm Machinery,"Omaha, Nebraska",0000836157
+LOAR,"Loar Holdings, Inc.",Industrials,Aerospace & Defense,"White Plains, New York",0002000178
 LPG,Dorian LPG Ltd.,Energy,Oil & Gas Storage & Transportation,"Stamford, Connecticut",0001596993
 LQDA,Liquidia Corporation,Health Care,Pharmaceuticals,"Morrisville, North Carolina",0001819576
 LQDT,"Liquidity Services, Inc.",Industrials,Diversified Support Services,"Bethesda, Maryland",0001235468
@@ -318,7 +318,6 @@ LTC,"LTC Properties, Inc.",Real Estate,Health Care REITs,"Westlake Village, Cali
 LTH,"Life Time Group Holdings, Inc.",Consumer Discretionary,Leisure Facilities,"Chanhassen, Minnesota",0001869198
 LUMN,Lumen Technologies,Communication Services,Alternative Carriers,"Monroe, Louisiana",0000018926
 LW,Lamb Weston,Consumer Staples,Packaged Foods & Meats,"Eagle, Idaho",0001679273
-LXP,Lexington Realty Trust,Real Estate,Diversified REITs,"New York City, New York",0000910108
 LYFT,"Lyft, Inc.",Industrials,Passenger Ground Transportation,"San Francisco, California",0001759509
 LZ,"LegalZoom.com, Inc.",Industrials,Research & Consulting Services,"Mountain View, California",0001286139
 LZB,"La-Z-Boy, Inc.",Consumer Discretionary,Home Furnishings,"Monroe, Michigan",0000057131
@@ -337,6 +336,7 @@ MD,Pediatrix Medical Group,Health Care,Health Care Services,"Sunrise, Florida",0
 MDU,"MDU Resources Group, Inc.",Utilities,Multi-Utilities,"Bismarck, North Dakota",0000067716
 MFP,"Midera Food Processing, Inc.",Industrials,Industrial Machinery & Supplies & Components,"Elgin, Illinois",0002088281
 MGEE,"MGE Energy, Inc.",Utilities,Electric Utilities,"Madison, Wisconsin",0001161728
+MGRC,McGrath RentCorp,Industrials,Environmental & Facilities Services,"Livermore, California",0000752714
 MGY,"Magnolia Oil & Gas, Corp.",Energy,Oil & Gas Exploration & Production,"Houston, Texas",0001698990
 MHK,Mohawk Industries,Consumer Discretionary,Home Furnishings,"Calhoun, Georgia",0000851968
 MHO,"M/I Homes, Inc.",Consumer Discretionary,Homebuilding,"Columbus, Ohio",0000799292
@@ -351,6 +351,7 @@ MRP,"Millrose Properties, Inc.",Real Estate,Single-Family Residential REITs,"Che
 MRTN,"Marten Transport, Ltd.",Industrials,Cargo Ground Transportation,"Mondovi, Wisconsin",0000799167
 MSEX,Middlesex Water Company,Utilities,Water Utilities,"Iselin, New Jersey",0000066004
 MSGK,MSG Knickerbockers Corp.,Communication Services,Movies & Entertainment,"New York City, New York",0001636519
+MSGR,MSG Rangers Corp.,Communication Services,Movies & Entertainment,"New York City, New York",0002132873
 MTCH,Match Group,Communication Services,Interactive Media & Services,"Dallas, Texas",0000891103
 MTH,Meritage Homes Corporation,Consumer Discretionary,Homebuilding,"Scottsdale, Arizona",0000833079
 MTRN,Materion Corp.,Materials,Diversified Metals & Mining,"Mayfield Heights, Ohio",0001104657
@@ -445,7 +446,6 @@ QDEL,QuidelOrtho,Health Care,Health Care Supplies,"San Diego, California",000190
 QNST,"QuinStreet, Inc.",Communication Services,Interactive Media & Services,"Foster City, California",0001117297
 QTWO,"Q2 Holdings, Inc.",Information Technology,Application Software,"Austin, Texas",0001410384
 RAL,Ralliant Corp,Information Technology,Electronic Equipment & Instruments,"New York City, New York",0002041385
-RAMP,"LiveRamp Holdings, Inc.",Information Technology,Application Software,"San Francisco, California",0000733269
 RCUS,"Arcus Biosciences, Inc.",Health Care,Biotechnology,"Hayward, California",0001724521
 RDN,"Radian Group, Inc.",Financials,Property & Casualty Insurance,"Philadelphia, Pennsylvania",0000890926
 RDNT,"RadNet, Inc.",Health Care,Health Care Services,"Los Angeles, California",0000790526
@@ -509,7 +509,7 @@ STBA,"S&T Bancorp, Inc.",Financials,Regional Banks,"Indiana, Pennsylvania",00007
 STC,Stewart Information Services Corporation,Financials,Property & Casualty Insurance,"Houston, Texas",0000094344
 STEP,StepStone Group,Financials,Asset Management & Custody Banks,"New York City, New York",0001796022
 STRA,"Strategic Education, Inc.",Consumer Discretionary,Education Services,"Herndon, Virginia",0001013934
-SUPN,"Supernus, Inc.",Health Care,Pharmaceuticals,"Rockville, Maryland",0001356576
+SUPN,"Supernus, Inc",Health Care,Pharmaceuticals,"Chesterfield County, Virginia",0001625297
 SXI,Standex International Corporation,Industrials,Industrial Machinery & Supplies & Components,"Salem, New Hampshire",0000310354
 SXT,Sensient Technologies,Materials,Specialty Chemicals,"Milwaukee, Wisconsin",0000310142
 TALO,"Talos Energy, Inc.",Energy,Oil & Gas Exploration & Production,"Houston, Texas",0001724965
